@@ -1,6 +1,6 @@
 {
   "category": "misc_mcp",
-  "generated_at": "2026-12-04T22:16:18.567492+00:00",
+  "generated_at": "2026-12-05T22:06:20.201843+00:00",
   "scope_note": "misc_mcp treats the awesome-mcp-korea section as a T4 community directory seed. Repository metadata, API credential scope, and security context remain separate enrichment layers until archived, license, and advisory fields are collected.",
   "summary": {
     "total_sources": 2,
@@ -148,7 +148,7 @@
       "article_count": 4,
       "event_count": 4,
       "latest_event_at": "2026-12-04T08:31:14.882400+00:00",
-      "age_days": 0.57,
+      "age_days": 1.57,
       "latest_title": "Korean Docs",
       "latest_url": "https://github.com/RionHwang0/korean-docs-mcp",
       "latest_mcp_domain": [],
