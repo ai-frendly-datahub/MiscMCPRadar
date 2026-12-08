@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-08",
+  "category": "misc_mcp",
+  "article_count": 5,
+  "source_count": 1,
+  "matched_count": 3,
+  "top_entities": [
+    {
+      "name": "Capability",
+      "count": 5
+    },
+    {
+      "name": "Provider",
+      "count": 1
+    }
+  ],
+  "sources": {
+    "Official MCP Registry Korea search": 5
+  },
+  "generated_at": "2026-12-08T03:54:56.300323+00:00"
+}
